@@ -98,6 +98,10 @@ We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.
 
 These RPG Maker plugins are open source. If they save you time, you can support ongoing work through [GitHub Sponsors](https://github.com/sponsors/SpaceFoon).
 
+One-time and monthly support also works through [Ko-fi](https://ko-fi.com/spacefoon).
+
+Monthly members can also join on [Patreon](https://www.patreon.com/SpaceFoon) to vote on upcoming plugin work and get early builds, depending on tier.
+
 ## 📝 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
