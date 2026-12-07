@@ -111,6 +111,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 Legacy repository workflows are separate from release publishing. Fugs Chat Bubbles builds releases and updates the shared directory on the owner's PC.
 
+CI for Linux and Windows runs only on the owner's self-hosted runners, never on GitHub-hosted runners; GitHub-hosted runners are used only for macOS. This repository is public, so the CI jobs for pull requests from forks are skipped and do not run on our machines.
+
 ## Shared plugin directory and website deployment
 
 This repository is the shared plugin directory. `plugins.json` (schema version 1) stores reviewed plugin metadata, release tags, ZIP links, and tagged JavaScript files with SHA-256 checksums. The generated table below reflects that manifest.
